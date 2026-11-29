@@ -1,16 +1,72 @@
-# React + Vite
+# Portfólio de Guilherme Magain Brum
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfólio pessoal desenvolvido com **React** e **Vite**, como atividade do curso FullStack Python da EBAC. Apresenta minha trajetória, projetos desenvolvidos durante o curso, habilidades técnicas e formas de contato.
 
-Currently, two official plugins are available:
+🔗 **Acesso online:** [link do deploy]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Seções
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Sobre Mim:** apresentação, foto e links de contato
+- **Projetos:** três projetos do curso, com descrição, tecnologias, imagens e links
+- **Habilidades:** tecnologias e competências adquiridas, organizadas por categoria
+- **Contato:** links para redes sociais e formulário de contato
 
-## Expanding the ESLint configuration
+## Tecnologias
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 18
+- Vite
+- CSS Modules
+- SVG animado para o fundo
+
+## Como rodar localmente
+
+### Pré-requisitos
+
+- [Node.js](https://nodejs.org/) na versão LTS
+- npm (instalado junto com o Node.js)
+
+### Passo a passo
+
+```bash
+# 1. Clone o repositório
+git clone [link do repositório]
+
+# 2. Entre na pasta do projeto
+cd portfolio
+
+# 3. Instale as dependências
+npm install
+
+# 4. Rode o servidor de desenvolvimento
+npm run dev
+```
+
+Depois, acesse `http://localhost:5173` no navegador.
+
+### Gerar a versão de produção
+
+```bash
+npm run build
+npm run preview
+```
+
+## Estrutura do projeto
+
+```
+src/
+├── assets/        # Imagens e fotos usadas no site
+├── components/    # Componentes reutilizáveis (Header, ProjetoCard, FundoCircuitos)
+├── data/          # Dados de projetos, habilidades e contatos
+├── sections/      # Seções da página (SobreMim, Projetos, Habilidades, Contato)
+├── App.jsx        # Montagem da página
+└── main.jsx       # Ponto de entrada da aplicação
+```
+
+Os dados ficam separados dos componentes. Para adicionar um projeto ou uma habilidade, basta editar os arquivos em `src/data/`, sem mexer nos componentes.
+
+## Projetos apresentados
+
+### API Pokémon
+API REST em Python que consome dados da PokeAPI e os armazena em banco relacional, com CRUD completo. O cache usa Redis, e o aquecimento do cache roda de forma
