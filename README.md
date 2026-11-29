@@ -69,4 +69,58 @@ Os dados ficam separados dos componentes. Para adicionar um projeto ou uma habil
 ## Projetos apresentados
 
 ### API Pokémon
-API REST em Python que consome dados da PokeAPI e os armazena em banco relacional, com CRUD completo. O cache usa Redis, e o aquecimento do cache roda de forma
+API REST em Python que consome dados da PokeAPI e os armazena em banco relacional, com CRUD completo. O cache usa Redis, e o aquecimento do cache roda de formaassíncrona com Celery e Kafka.
+
+**Tecnologias:** Python, FastAPI, Redis, Celery, Kafka, Podman
+
+🔗 [Repositório](https://github.com/GuiMagain/pokemon-api) · [Demonstração](https://pokemon-api-aebh.onrender.com)
+
+### Barbearia Bootstrap
+Site responsivo para uma barbearia, com vitrine de serviços em grid, mural de depoimentos em layout masonry e formulário de contato.
+
+**Tecnologias:** HTML5, CSS3, Bootstrap 5
+
+🔗 [Repositório](https://github.com/GuiMagain/barbearia.bootstrap)
+
+### Pet&Style
+Site de produtos para pets, com layout em Tailwind CSS. Otimizações de imagem e desempenho foram medidas com o Lighthouse.
+
+**Tecnologias:** HTML5, Tailwind CSS
+
+🔗 [Repositório](https://github.com/GuiMagain/site.pet)
+
+## Autor
+
+**Guilherme Magain Brum**
+Estudante de Análise e Desenvolvimento de Sistemas (UNINTER) e desenvolvedor formado em FullStack Python pela EBAC.
+
+- LinkedIn: [linkedin.com/in/guilhermemagainbrum](https://www.linkedin.com/in/guilhermemagainbrum)
+- GitHub: [github.com/GuiMagain](https://github.com/GuiMagain)
+- Vercel: (assíncrona com Celery e Kafka.
+
+**Tecnologias:** Python, FastAPI, Redis, Celery, Kafka, Podman
+
+🔗 [Repositório](https://github.com/GuiMagain/pokemon-api) · [Demonstração](https://pokemon-api-aebh.onrender.com)
+
+### Barbearia Bootstrap
+Site responsivo para uma barbearia, com vitrine de serviços em grid, mural de depoimentos em layout masonry e formulário de contato.
+
+**Tecnologias:** HTML5, CSS3, Bootstrap 5
+
+🔗 [Repositório](https://github.com/GuiMagain/barbearia.bootstrap)
+
+### Pet&Style
+Site de produtos para pets, com layout em Tailwind CSS. Otimizações de imagem e desempenho foram medidas com o Lighthouse.
+
+**Tecnologias:** HTML5, Tailwind CSS
+
+🔗 [Repositório](https://github.com/GuiMagain/site.pet)
+
+## Autor
+
+**Guilherme Magain Brum**
+Estudante de Análise e Desenvolvimento de Sistemas (UNINTER) e desenvolvedor formado em FullStack Python pela EBAC.
+
+- LinkedIn: [linkedin.com/in/guilhermemagainbrum](https://www.linkedin.com/in/guilhermemagainbrum)
+- GitHub: [github.com/GuiMagain](https://github.com/GuiMagain)
+- Vercel: [(https://portfolio-pearl-six-cwp79dzqup.vercel.app/)]
