@@ -1,25 +1,14 @@
-.foto {
-    width: 220px;
-    height: 220px;
-    flex-shrink: 0;
-    object-fit: cover;
-    object-position: 50% 15%;
-    border-radius: 50%;
-    margin: 0 auto 1rem;
-    -webkit-mask-image: radial-gradient(circle closest-side, #000 50%, transparent 100%);
-    mask-image: radial-gradient(circle closest-side, #000 50%, transparent 100%); 
-}
-
 .secao {
   padding: 3rem 1.5rem;
+  max-width: 1280px;
+  margin: 0 auto;
 }
 
 .conteudo {
   display: flex;
   align-items: center;
   gap: 2rem;
-  max-width: 960px;
-  margin: 0 auto;
+  flex-wrap: wrap;
 }
 
 .foto {
@@ -27,22 +16,47 @@
   height: 220px;
   flex-shrink: 0;
   object-fit: cover;
+  object-position: 50% 15%;
   border-radius: 50%;
-  -webkit-mask-image: radial-gradient(circle, #000 55%, transparent 100%);
-  mask-image: radial-gradient(circle, #000 55%, transparent 100%);
+  -webkit-mask-image: radial-gradient(circle closest-side, #000 50%, transparent 100%);
+  mask-image: radial-gradient(circle closest-side, #000 50%, transparent 100%);
 }
 
-.texto p {
-  color: var(--cor-texto-suave);
+.texto {
+  flex: 1 1 320px;
 }
 
 .texto h2 {
   color: var(--cor-destaque);
+  margin-top: 0;
+}
+
+.texto p {
+  color: var(--cor-texto-suave);
+  line-height: 1.6;
+}
+
+.contatoRapido {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+}
+
+.contatoRapido a {
+  color: var(--cor-secundaria);
+  font-weight: 600;
 }
 
 @media (max-width: 720px) {
   .conteudo {
     flex-direction: column;
     text-align: center;
+  }
+
+  .contatoRapido {
+    justify-content: center;
   }
 }

@@ -4,7 +4,7 @@
   --cor-texto: #ffffff;
   --cor-destaque: #c9fa64;
   --cor-secundaria: #15a474;
-  --cor-texto-suave: #a1a1aa;
+  --cor-texto-suave: #c4c4cc;
 }
 
 body {
@@ -19,4 +19,15 @@ html {
 
 section {
   scroll-margin-top: 5rem;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+main {
+  position: relative;
+  z-index: 1;
 }

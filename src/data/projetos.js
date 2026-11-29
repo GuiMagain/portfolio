@@ -1,3 +1,7 @@
+import pokeapiImg from '../assets/pokeapi.png';
+import barbeariaImg from '../assets/barber1.jpeg';
+import petImg from '../assets/pet1.png';
+
 export const projetos = [
     {
         id: 'pokemon-api',
@@ -7,7 +11,8 @@ export const projetos = [
         tecnologias: ['Python', 'FastAPI', 'Redis', 'Celery', 'Kafka', 'Podman'],
         repositorio: 'https://github.com/GuiMagain/pokemon-api',
         demonstracao: 'https://pokemon-api-aebh.onrender.com',
-        imagem:  null,
+        imagem:  pokeapiImg,
+        Alt: 'Resultados buscados ultilizando a API retornando os valores desejandos em formato JSON ',
     },
     {
         id: 'barbearia',
@@ -17,7 +22,8 @@ export const projetos = [
         tecnologias: ['HTML5', 'CSS3', 'Bootstrap 5'],
         repositorio: 'https://github.com/GuiMagain/barbearia.bootstrap',
         demonstracao: null,
-        imagem: null,
+        imagem: barbeariaImg,
+        alt: 'Página inicial do site da barbearia',
     },
     {
         id: 'pet-style',
@@ -27,6 +33,7 @@ export const projetos = [
         tecnologias: ['HTML5', 'TailWind CSS'],
         repositorio: 'https://github.com/GuiMagain/site.pet',
         demonstracao: null,
-        imagem: null,
+        imagem: petImg,
+        alt: 'Página inicial do site Pet&Style'
     },
 ]
