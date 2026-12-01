@@ -18,7 +18,7 @@ export const projetos = [
         id: 'barbearia',
         titulo: 'Barbearia Bootstrap',
         descricao:
-            'Site responsivo para uma barvearia, com vitrine de serviços em grid, mural de depoimentos em layout masonry e formulário para contato.',
+            'Site responsivo para uma barbearia, com vitrine de serviços em grid, mural de depoimentos em layout masonry e formulário para contato.',
         tecnologias: ['HTML5', 'CSS3', 'Bootstrap 5'],
         repositorio: 'https://github.com/GuiMagain/barbearia.bootstrap',
         demonstracao: null,
